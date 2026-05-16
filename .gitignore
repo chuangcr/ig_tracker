@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android local config (contains SDK path, must not be committed)
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Generated
+*.apk
+*.aab
+*.dex
+
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+
+# Claude Code memory (local only)
+.claude/

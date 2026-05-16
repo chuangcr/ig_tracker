@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IG Tracker</string>
+    <string name="brand_logo_initials">IG</string>
+    <string name="brand_name">IG Tracker</string>
+    <string name="brand_product_name">追蹤分析工具</string>
+
+    <!-- Common actions -->
+    <string name="action_back">返回</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_logout">登出</string>
+    <string name="action_refresh">重新整理</string>
+    <string name="action_submit">送出</string>
+    <string name="action_cancel_sync">中止</string>
+    <string name="action_settings">設定</string>
+    <string name="unit_person_count">%d 人</string>
+
+    <!-- Disclaimer (first-launch risk warning) -->
+    <string name="disclaimer_title">使用前請閱讀</string>
+    <string name="disclaimer_content">本 App 使用 Instagram 非官方私有 API，可能違反 Instagram 使用條款（ToS）。\n\n使用風險包括：\n• 帳號 Session 被暫時封鎖\n• 帳號需要重新驗證\n• 極少數情況下帳號可能被停用\n\n建議每日同步不超過 2～3 次，避免短時間頻繁操作。\n\n本 App 開發者不對任何帳號問題負責。</string>
+    <string name="disclaimer_accept">我已了解風險，繼續使用</string>
+
+    <!-- Home Screen -->
+    <string name="logout_confirm_title">登出確認</string>
+    <string name="logout_confirm_message">確定要登出嗎？所有本地資料將被清除。</string>
+    <string name="section_account_overview">帳號概覽</string>
+    <string name="section_follow_analysis">追蹤分析</string>
+    <string name="section_recent_changes">近期異動</string>
+    <string name="followers">追蹤者</string>
+    <string name="following">追蹤中</string>
+    <string name="mutual">互相追蹤</string>
+    <string name="not_following_back_title">沒有回追你的人</string>
+    <string name="not_following_back_desc">你追蹤但對方未追蹤你</string>
+    <string name="not_followed_back_title">你沒追蹤的粉絲</string>
+    <string name="not_followed_back_desc">追蹤你但你未追蹤對方</string>
+    <string name="mutual_desc">雙方互相追蹤</string>
+    <string name="new_followers">新增追蹤者</string>
+    <string name="lost_followers">退追你的人</string>
+
+    <!-- Follow List types -->
+    <string name="list_type_not_following_back">沒有回追你</string>
+    <string name="list_type_not_followed_back">你沒有追蹤</string>
+    <string name="list_type_mutual">互相追蹤</string>
+    <string name="list_type_new_followers">新增追蹤者</string>
+    <string name="list_type_lost_followers">退追你的人</string>
+    <string name="list_type_followers">所有追蹤者</string>
+    <string name="list_type_following">所有追蹤中</string>
+
+    <!-- Changes Screen -->
+    <string name="changes_screen_title">追蹤異動記錄</string>
+    <string name="changes_empty">尚無異動記錄\n請等待下次資料同步後比對</string>
+    <string name="label_new">新增</string>
+    <string name="label_lost">退追</string>
+
+    <!-- Login Screen -->
+    <string name="login_tagline">分析您的 Instagram 追蹤關係\n掌握粉絲動態異動</string>
+    <string name="login_button">使用 Instagram 帳號登入</string>
+    <string name="login_disclaimer">本應用程式僅供個人使用\n登入資訊僅儲存於您的裝置</string>
+
+    <!-- Follow List Screen -->
+    <string name="search_placeholder">搜尋用戶名稱…</string>
+    <string name="empty_no_data">目前沒有資料</string>
+    <string name="empty_no_results">找不到符合的用戶</string>
+
+    <!-- Status Bar -->
+    <string name="status_sync_done">資料已更新完成</string>
+    <string name="status_last_updated">更新時間：%s</string>
+
+    <!-- Duration labels -->
+    <string name="duration_today">今天開始追蹤</string>
+    <string name="duration_days">已追蹤 %d 天</string>
+    <string name="duration_months">已追蹤 %d 個月</string>
+    <string name="duration_years">已追蹤 %d 年</string>
+    <string name="duration_years_months">已追蹤 %d 年 %d 個月</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">設定</string>
+    <string name="settings_theme">外觀主題</string>
+    <string name="settings_language">語言</string>
+    <string name="theme_system">跟隨系統</string>
+    <string name="theme_light">淺色</string>
+    <string name="theme_dark">深色</string>
+    <string name="language_system">跟隨系統</string>
+    <string name="language_chinese">中文</string>
+    <string name="language_english">English</string>
+</resources>

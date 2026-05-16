@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 偷看的相機 — 鏡頭是一顆斜眼偷瞄的大眼睛 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 觀景窗凸起（先畫，讓機身蓋住下緣） -->
+    <path
+        android:fillColor="#FF2D2A3F"
+        android:pathData="M49,36 L59,36 A3,3 0 0 1 62,39 L62,44 L46,44 L46,39 A3,3 0 0 1 49,36 Z" />
+
+    <!-- 相機機身 -->
+    <path
+        android:fillColor="#FF2D2A3F"
+        android:pathData="M42,42 L66,42 A12,12 0 0 1 78,54 L78,72 A12,12 0 0 1 66,84 L42,84 A12,12 0 0 1 30,72 L30,54 A12,12 0 0 1 42,42 Z" />
+
+    <!-- 閃光燈小黃點 -->
+    <path
+        android:fillColor="#FFFFD54F"
+        android:pathData="M65,52 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" />
+
+    <!-- 鏡頭外環 -->
+    <path
+        android:fillColor="#FF15131F"
+        android:pathData="M35,65 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z" />
+
+    <!-- 眼白 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M39,65 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+
+    <!-- 瞳孔（偏右上 — 斜眼偷看） -->
+    <path
+        android:fillColor="#FF15131F"
+        android:pathData="M51,61 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" />
+
+    <!-- 反光亮點 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M58.5,58 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0 Z" />
+
+</vector>
